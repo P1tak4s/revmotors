@@ -1,0 +1,20 @@
+import type { MetadataRoute } from 'next';
+import { SITE } from '@/lib/site';
+
+export default function manifest(): MetadataRoute.Manifest {
+  return {
+    name: SITE.name,
+    short_name: SITE.name,
+    description: SITE.description,
+    start_url: '/',
+    display: 'standalone',
+    background_color: '#ffffff',
+    theme_color: '#2563eb',
+    lang: 'lt-LT',
+    orientation: 'portrait',
+    icons: [
+      { src: '/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+      { src: '/apple-touch-icon.svg', sizes: '180x180', type: 'image/svg+xml' },
+    ],
+  };
+}

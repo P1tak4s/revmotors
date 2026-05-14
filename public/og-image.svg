@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e40af"/>
+      <stop offset="1" stop-color="#0b1e4d"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="white" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+
+  <rect x="80" y="80" width="64" height="64" rx="16" fill="#2563eb"/>
+  <path d="M97 130V94h21c7 0 11 4 11 10 0 4-2 8-7 9l6 17h-8l-6-14h-11v14h-6Zm6-20h12c3 0 5-2 5-5s-2-5-5-5h-12v10Z" fill="white"/>
+  <circle cx="135" cy="100" r="4" fill="white" opacity="0.85"/>
+  <text x="160" y="135" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="42" fill="white">RevMotors</text>
+
+  <text x="80" y="320" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="88" fill="white" letter-spacing="-2">Patikimas kelias</text>
+  <text x="80" y="420" font-family="Plus Jakarta Sans, Inter, sans-serif" font-weight="800" font-size="88" fill="#93c5fd" letter-spacing="-2">iki kito automobilio</text>
+
+  <text x="80" y="510" font-family="Inter, sans-serif" font-weight="500" font-size="28" fill="#cbd5e1">Pardavimas · Komisas · Parvežimas · Saugykla</text>
+
+  <rect x="80" y="540" width="220" height="56" rx="28" fill="white"/>
+  <text x="190" y="577" font-family="Inter, sans-serif" font-weight="700" font-size="20" fill="#1e40af" text-anchor="middle">revmotors.lt</text>
+
+  <text x="1120" y="600" font-family="Inter, sans-serif" font-weight="500" font-size="20" fill="white" opacity="0.7" text-anchor="end">Vilnius · Lietuva</text>
+</svg>

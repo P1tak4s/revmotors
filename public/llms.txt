@@ -1,0 +1,36 @@
+# RevMotors
+
+> Patikimas automobilių prekybos partneris Lietuvoje. Parduodame naudotus automobilius su garantija,
+> padedame parduoti komiso pagrindu, parvežame iš užsienio pagal užsakymą bei siūlome sezoninę
+> automobilių saugyklą Vilniuje.
+
+RevMotors yra Vilniuje veikianti automobilių prekybos bendrovė, jungianti keturias paslaugas:
+pardavimą, komisą, parvežimą iš Vokietijos / Nyderlandų / Belgijos rinkų ir uždarą šildomą
+saugyklą. Visi pardavimo automobiliai patikrinami pagal 100+ punktų metodiką ir parduodami su iki
+12 mėnesių garantija.
+
+## Paslaugos
+
+- **Automobilių pardavimas** — naudoti automobiliai su patikrinta istorija ir garantija. /paslaugos#pardavimas
+- **Pardavimas komiso pagrindu** — parduodame jūsų automobilį už geriausią rinkos kainą. /paslaugos#komisas
+- **Parvežimas pagal užsakymą** — surandame ir parvešame tikslų automobilį iš ES. /paslaugos#parvezimas
+- **Automobilių saugykla** — šildoma uždara saugykla ne sezono metu. /paslaugos#saugykla
+
+## Pagrindiniai puslapiai
+
+- [Pradžia](https://revmotors.lt/)
+- [Visi parduodami automobiliai](https://revmotors.lt/automobiliai)
+- [Paslaugos](https://revmotors.lt/paslaugos)
+- [Apie mus](https://revmotors.lt/apie)
+- [Kontaktai](https://revmotors.lt/kontaktai)
+
+## Kontaktai
+
+- Adresas: Vilnius, Lietuva
+- El. paštas: info@revmotors.lt
+- Darbo laikas: I–V 09:00–18:00, VI 10:00–15:00
+
+## Optional
+
+- [Privatumo politika](https://revmotors.lt/privatumas)
+- [Naudojimosi taisyklės](https://revmotors.lt/taisykles)
